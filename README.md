@@ -18,7 +18,6 @@ You play a "dreamer" with a Mind Cannon (a gun), a sword and a body. Rounds are 
 - **Lots of ways to play.** Last man standing, team death match, capture the flag, domination, king of the hill, infection tag, co-op survival against waves of enemies, and Pong (a huge orb that is the only thing that can hurt you).
 - **Online or on one screen.** Up to 16 players online (host and join, with Steam), local split-screen co-op, or single-player survival.
 - **Make your own dreamer.** A big character editor: body, parts, clothes, hair, faces, poses, voices and your own drawings. Draw your own spray-paint emotes (they can even animate), and make your own enemies and prefabs.
-- **The Dream Realms ("the Drift").** Drift through floating voxel dreams: islands, caves, seas and strange towns you can explore, build in, farm, craft in and make your own. Realms you claim are saved.
 
 ## Download
 
