@@ -36,7 +36,7 @@ What you can do:
 - **Scan it yourself** on [virustotal.com](https://www.virustotal.com). One or two vendors flagging a game as a generic "Trojan" or "heuristic" detection, and the rest clean, is the usual false positive.
 - **If Defender removes it,** open Windows Security > Virus & threat protection > Protection history, restore it, and add the folder to the exclusions if you trust it. If you would rather not, do not run it.
 - **SmartScreen "unknown publisher":** click "More info", then "Run anyway".
-- The game never asks for admin rights, and the only online things it uses are the multiplayer you start (Steam or GD-Sync) and nothing else.
+- The game does not ask for admin rights. It only goes online for the multiplayer you start yourself (through Steam or GD-Sync).
 
 Current download: `MindWop0.9.98.99.zip`
 `SHA-256: E1EC18D957EEFFAAC9414BAF9C3C707CEE4452CCD8D4D8DACCA9F72BDE1550F7`
