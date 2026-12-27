@@ -7,7 +7,7 @@ You play a "dreamer" with a Mind Cannon (a gun), a sword and a body. Rounds are 
 | | |
 |---|---|
 | ![A dreamer crouching in a giant grid bowl](screenshots/grid-bowl.png) | ![A dreamer covered in sticky notes on the moon](screenshots/sticky-notes.png) |
-| ![A dreamer on a stump in a field of pink stars](screenshots/star-field.png) | ![A dreamer sitting on a chair in a brick maze](screenshots/chair.png) |
+| ![A dreamer sitting on a chair in a brick maze](screenshots/chair.png) |
 
 ![A tiny dreamer in front of a huge red city](screenshots/red-city.png)
 
