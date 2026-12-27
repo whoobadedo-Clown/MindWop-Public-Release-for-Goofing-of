@@ -1,5 +1,49 @@
 # MindWop
 
-MindWop is a 3rd person PvP roguelike with a mash up of ideas.
+**A 3D, third-person, Rounds-style PvP roguelike about dreamers who fight in dreams.**
 
-Download the latest Windows build from the Releases page, unzip it and run `MindWop.exe`.
+You play a "dreamer" with a Mind Cannon (a gun), a sword and a body. Rounds are short. When one ends, the losers pick a new card, so every match keeps changing and nobody stays on top for long. Mash-up of ideas, made with Godot 4.7 and a lot of drawing.
+
+| | |
+|---|---|
+| ![A dreamer crouching in a giant grid bowl](screenshots/grid-bowl.png) | ![A dreamer covered in sticky notes on the moon](screenshots/sticky-notes.png) |
+| ![A dreamer on a stump in a field of pink stars](screenshots/star-field.png) | ![A dreamer sitting on a chair in a brick maze](screenshots/chair.png) |
+
+![A tiny dreamer in front of a huge red city](screenshots/red-city.png)
+
+## What you do
+
+- **Fight in rounds.** The last dreamer (or team) standing wins the round. Losers choose a new card. First to the points target wins the match, then everyone starts over.
+- **Cards change everything.** Cards change your gun, your sword and your body: how bullets leave, fly, hit and fade, and what you can do in the air, on walls and in water. Each card sits in a socket, so where you put it matters.
+- **Lots of ways to play.** Last man standing, team death match, capture the flag, domination, king of the hill, infection tag, co-op survival against waves of enemies, and Pong (a huge orb that is the only thing that can hurt you).
+- **Online or on one screen.** Up to 16 players online (host and join, with Steam), local split-screen co-op, or single-player survival.
+- **Make your own dreamer.** A big character editor: body, parts, clothes, hair, faces, poses, voices and your own drawings. Draw your own spray-paint emotes (they can even animate), and make your own enemies and prefabs.
+- **The Dream Realms ("the Drift").** Drift through floating voxel dreams: islands, caves, seas and strange towns you can explore, build in, farm, craft in and make your own. Realms you claim are saved.
+
+## Download
+
+Go to the [Releases](../../releases) page, download the latest `MindWop....zip`, unzip it somewhere and run `MindWop.exe`. Windows, 64-bit. No installer.
+
+This is an early, work-in-progress build made for goofing around with friends: expect bugs, and expect things to change.
+
+## Is it safe? (Windows says it found a virus)
+
+Yes, but you are right to check. MindWop is not signed with a paid code-signing certificate and each new build of a new, small game has no "reputation" with Windows yet, so Windows Defender or SmartScreen sometimes flags it, or even removes it. This is a known false positive for small games made with the Godot engine. It happens for plenty of harmless games.
+
+What you can do:
+
+- **Check what you got.** The SHA-256 of the current download is below. In PowerShell: `Get-FileHash MindWop0.9.98.99.zip`. If it matches, it is the file that was uploaded here.
+- **Scan it yourself** on [virustotal.com](https://www.virustotal.com). One or two vendors flagging a game as a generic "Trojan" or "heuristic" detection, and the rest clean, is the usual false positive.
+- **If Defender removes it,** open Windows Security > Virus & threat protection > Protection history, restore it, and add the folder to the exclusions if you trust it. If you would rather not, do not run it.
+- **SmartScreen "unknown publisher":** click "More info", then "Run anyway".
+- The game never asks for admin rights, and the only online things it uses are the multiplayer you start (Steam or GD-Sync) and nothing else.
+
+Current download: `MindWop0.9.98.99.zip`
+`SHA-256: E1EC18D957EEFFAAC9414BAF9C3C707CEE4452CCD8D4D8DACCA9F72BDE1550F7`
+(`MindWop.exe` inside: `0AF890A989E495CEEE7570213CBBDCB880504B3EEC6252E49160A41F587F2092`)
+
+If you are a Windows or antivirus vendor: this is a false positive, and we have no way of fixing it on our side other than submitting the file to you; please whitelist it.
+
+## Made with
+
+[Godot Engine](https://godotengine.org) 4.7, GDScript, GodotSteam and GD-Sync.
