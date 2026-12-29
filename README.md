@@ -2,7 +2,13 @@
 
 **A 3D, third-person, Rounds-style PvP roguelike about dreamers who fight in dreams.**
 
-You play a "dreamer" with a Mind Cannon (a gun), a sword and a body. Rounds are short. When one ends, the losers pick a new card, so every match keeps changing and nobody stays on top for long. Mash-up of ideas, made with Godot 4.7 and a lot of drawing.
+You play a "dreamer" with a Mind Cannon (a gun), a sword and a body. Rounds are short. When one ends, the losers pick a new card, so every match keeps changing and nobody stays on top for long. Mash-up of ideas, made with Godot 4.7 and a lot of drawing. game is heavily inspired by Rounds in its sort of premise, which was the goal to make a sorta 3d rounds like.
+Rounds is simple and fun and rather straight forward, i fear this project may have gotten out of hand and got a bit too complicated, but my goal was to design a sorta concept that opend up the space and movement with more player control and expression. 
+
+the current issues i think is players feel too floaty, and bullets are rather slow, making the Time to kill rather long, as well as players base hp being a bit too much. there are elements I'm happy with like the visuals though they need work in some areas, and the UX still just looks strange, that's on my part I'm really bad at UX.
+
+theres still things i want to change but would love player feedback.
+still lots of bugs and other things that need work.
 
 | | |
 |---|---|
