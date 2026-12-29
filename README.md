@@ -10,6 +10,11 @@ the current issues i think is players feel too floaty, and bullets are rather sl
 theres still things i want to change but would love player feedback.
 still lots of bugs and other things that need work.
 
+there is a half baked single player mode but i didn't get too far into designing it and its really Rough, its also using a lot of placeholder models, Play at your own risk.
+
+theirs local split screen set up if you want couch play. its a bit rough too.
+
+and online and steam support, lobby search. the pvp online is the most complete.
 | | |
 |---|---|
 | ![A dreamer crouching in a giant grid bowl](screenshots/grid-bowl.png) | ![A dreamer covered in sticky notes on the moon](screenshots/sticky-notes.png) |
@@ -51,4 +56,12 @@ If you are a Windows or antivirus vendor: this is a false positive, and we have 
 
 ## Made with
 
-[Godot Engine](https://godotengine.org) 4.7, GDScript, GodotSteam and GD-Sync.
+[Godot Engine](https://godotengine.org) 4.7, GDScript, GodotSteam and GD-Sync. 
+
+Claude Code did all the programing :/ i cuck coded it but all the art and animation is mine, granted there is some place holder models that im working on replacing.
+
+This project in the end was just a concept and something i wanted to play with friends, and maybe intrest others in the idea or concept whether that be to encourage them to design their own idea or version or not.
+
+Personally I've spent a majority of my life doing art and i need to start learning to code. Time and life get in the way though and i believe my interests are shifting in other directions from game development so the amount of time i actually have to dedicate to game design is rather limited.
+
+if I'm able to get this more fleshed out I want to get higher actuall musicians to make some tracks for the game atm its all AI : /
